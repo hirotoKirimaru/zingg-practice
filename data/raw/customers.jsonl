@@ -1,0 +1,20 @@
+{"id":"1","fname":"John","lname":"Smith","email":"john.smith@example.com","address":"123 Main St, New York"}
+{"id":"2","fname":"Jon","lname":"Smith","email":"j.smith@example.com","address":"123 Main Street, NYC"}
+{"id":"3","fname":"Johnny","lname":"Smithe","email":"john.smith@example.com","address":"123 Main St., New York, NY"}
+{"id":"4","fname":"Mary","lname":"Johnson","email":"mary.j@example.com","address":"456 Oak Ave, Los Angeles"}
+{"id":"5","fname":"Mary","lname":"Jonson","email":"mary.johnson@example.com","address":"456 Oak Avenue, LA"}
+{"id":"6","fname":"Robert","lname":"Brown","email":"rbrown@example.com","address":"789 Elm Dr, Chicago"}
+{"id":"7","fname":"Bob","lname":"Brown","email":"r.brown@example.com","address":"789 Elm Drive, Chicago, IL"}
+{"id":"8","fname":"Elizabeth","lname":"Williams","email":"liz.w@example.com","address":"321 Pine Rd, Boston"}
+{"id":"9","fname":"Liz","lname":"Williams","email":"elizabeth.williams@example.com","address":"321 Pine Road, Boston, MA"}
+{"id":"10","fname":"Michael","lname":"Davis","email":"mike.davis@example.com","address":"654 Cedar Ln, Seattle"}
+{"id":"11","fname":"Mike","lname":"Davies","email":"m.davis@example.com","address":"654 Cedar Lane, Seattle, WA"}
+{"id":"12","fname":"Jennifer","lname":"Miller","email":"jen.miller@example.com","address":"987 Birch St, Austin"}
+{"id":"13","fname":"Jen","lname":"Miler","email":"jennifer.m@example.com","address":"987 Birch Street, Austin, TX"}
+{"id":"14","fname":"David","lname":"Wilson","email":"dwilson@example.com","address":"147 Maple Way, Denver"}
+{"id":"15","fname":"Dave","lname":"Wilson","email":"david.wilson@example.com","address":"147 Maple Way, Denver, CO"}
+{"id":"16","fname":"Sarah","lname":"Moore","email":"sarah.moore@example.com","address":"258 Walnut Blvd, Miami"}
+{"id":"17","fname":"Sara","lname":"More","email":"s.moore@example.com","address":"258 Walnut Boulevard, Miami, FL"}
+{"id":"18","fname":"Christopher","lname":"Taylor","email":"chris.taylor@example.com","address":"369 Spruce Ct, Portland"}
+{"id":"19","fname":"Chris","lname":"Tailor","email":"christopher.t@example.com","address":"369 Spruce Court, Portland, OR"}
+{"id":"20","fname":"Amanda","lname":"Anderson","email":"amanda.a@example.com","address":"741 Aspen Pl, Phoenix"}

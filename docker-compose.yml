@@ -1,0 +1,12 @@
+services:
+  zingg:
+    image: zinggai/zingg:0.4.0
+    container_name: zingg-practice
+    working_dir: /zingg
+    volumes:
+      - ./:/zingg/workspace
+    environment:
+      SPARK_LOCAL_IP: "127.0.0.1"
+      SPARK_DRIVER_MEMORY: "2g"
+    stdin_open: true
+    tty: true
