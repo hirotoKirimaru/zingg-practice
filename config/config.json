@@ -1,0 +1,58 @@
+{
+  "fieldDefinition": [
+    {
+      "fieldName": "id",
+      "matchType": "DONT_USE",
+      "fields": "id",
+      "dataType": "string"
+    },
+    {
+      "fieldName": "fname",
+      "matchType": "FUZZY",
+      "fields": "fname",
+      "dataType": "string"
+    },
+    {
+      "fieldName": "lname",
+      "matchType": "FUZZY",
+      "fields": "lname",
+      "dataType": "string"
+    },
+    {
+      "fieldName": "email",
+      "matchType": "EMAIL",
+      "fields": "email",
+      "dataType": "string"
+    },
+    {
+      "fieldName": "address",
+      "matchType": "FUZZY",
+      "fields": "address",
+      "dataType": "string"
+    }
+  ],
+  "output": [
+    {
+      "name": "output",
+      "format": "json",
+      "props": {
+        "location": "/zingg/workspace/data/output/"
+      },
+      "mode": "Overwrite"
+    }
+  ],
+  "data": [
+    {
+      "name": "customers",
+      "format": "json",
+      "props": {
+        "location": "/zingg/workspace/data/raw/"
+      },
+      "schema": "id string, fname string, lname string, email string, address string"
+    }
+  ],
+  "labelDataSampleSize": 0.5,
+  "numPartitions": 4,
+  "modelId": "customers",
+  "zinggDir": "/zingg/workspace/models"
+}
